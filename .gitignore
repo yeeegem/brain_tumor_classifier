@@ -1,0 +1,9 @@
+models/
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+.env
+*.weights.h5
+.claude
