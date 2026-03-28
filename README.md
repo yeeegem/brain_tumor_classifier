@@ -2,6 +2,8 @@
 
 A REST API that classifies brain MRI scans into four categories: **glioma**, **meningioma**, **no tumor**, and **pituitary** tumor.
 
+![Sample MRI scans from the dataset](assets/sample_mri.jpg)
+
 The model is based on **EfficientNetV2S** pretrained on ImageNet, fine-tuned on the [Brain Tumor MRI Dataset](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) at 512×512 resolution. It achieves ~96.5% validation accuracy.
 
 ## API
@@ -31,7 +33,7 @@ curl -X POST https://<your-app>.fly.dev/predict \
 
 ## Model
 
-The training notebook is available on [Google Colab](https://colab.research.google.com/drive/1TadwY33H_IvguRIbm8QpJwDIrQ5TtnMz).
+The training notebook is available on [Google Colab](https://colab.research.google.com/drive/1TadwY33H_IvguRIbm8QpJwDIrQ5TtnMz?usp=sharing). A detailed walkthrough of the approach is in the [project presentation](https://docs.google.com/presentation/d/1kO6tsqnGjeZRPzYMjrp2QMltrWzkyhr0EO4SDxotjUo/edit?usp=sharing).
 
 After training, export the model:
 
