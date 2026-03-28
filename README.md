@@ -4,7 +4,7 @@ A REST API that classifies brain MRI scans into four categories: **glioma**, **m
 
 ![Sample MRI scans from the dataset](assets/sample_mri.jpg)
 
-The model is based on **EfficientNetV2S** pretrained on ImageNet, fine-tuned on the [Brain Tumor MRI Dataset](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) at 512×512 resolution. It achieves ~96.5% validation accuracy.
+The model is based on **EfficientNetV2S** pretrained on ImageNet, fine-tuned on the [Brain Tumor MRI Dataset](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) at 512×512 resolution
 
 ## API
 
